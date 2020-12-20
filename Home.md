@@ -13,10 +13,11 @@ The movement in the board is on a weighted directed graph, on which Pokemon are 
 4) Continuous management of the agents until the game is over
 
 ## Legend
-Blue Point - Vertex.<br/>
-Red point - The Agent.<br/>
-Yellow Point - Pokemon that located from higher vertex to lower vertex.<br/>
-Green Point - Pokemon that located from lower vertex to higher vertex.<br/>
+![example of level 17](https://user-images.githubusercontent.com/74831687/102721155-bffd2a00-4301-11eb-984d-1ee290f3747e.png)
+Small Blue Pokeball - Vertex.<br/>
+Big Blue Pokeball - The Agent.<br/>
+Charmander (the Orange Pokemon) - Pokemon that located from higher vertex to lower vertex.<br/>
+bulbasaur (the Green Pokemon) - Pokemon that located from lower vertex to higher vertex.<br/>
 
 ## Score Board
 | Levels        | Grade         | Moves         | 
