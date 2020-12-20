@@ -21,6 +21,7 @@ Green Point - Pokemon that located from lower vertex to higher vertex.<br/>
 ## Score Board
 | Levels        | Grade         | Moves         | 
 |:-------------:|:-------------:|:-------------:|
+| Level 0       |               |               |
 | Level 1       |               |               |
 | Level 2       |               |               |
 | Level 3       |               |               |
@@ -44,6 +45,6 @@ Green Point - Pokemon that located from lower vertex to higher vertex.<br/>
 | Level 21      |               |               |
 | Level 22      |               |               |
 | Level 23      |               |               |
-| Level 24      |               |               |
+
 
 
