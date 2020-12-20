@@ -17,7 +17,7 @@ The movement in the board is on a weighted directed graph, on which Pokemon are 
 Small Blue Pokeball - Vertex.<br/>
 Big Blue Pokeball - The Agent.<br/>
 Charmander (the Orange Pokemon) - Pokemon that located from higher vertex to lower vertex.<br/>
-bulbasaur (the Green Pokemon) - Pokemon that located from lower vertex to higher vertex.<br/>
+Bulbasaur (the Green Pokemon) - Pokemon that located from lower vertex to higher vertex.<br/>
 
 ## Score Board
 | Levels        | Grade         | Moves         | 
