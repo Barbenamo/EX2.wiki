@@ -18,4 +18,14 @@ Red point - The Agent.<br/>
 Yellow Point - Pokemon that located from higher vertex to lower vertex.<br/>
 Green Point - Pokemon that located from lower vertex to higher vertex.<br/>
 
+## Score Board
+| Levels        | Grade         | Moves         | 
+|:-------------:|:-------------:|:-------------:|
+| Level 1       | right-aligned |               |
+| Level 2       | centered      |               |
+| Level 1       | right-aligned |               |
+| Level 1       | right-aligned |               |
+| Level 1       | right-aligned |               |
+| Level 1       | right-aligned |               |
+| Level 1       | right-aligned |               |
 
