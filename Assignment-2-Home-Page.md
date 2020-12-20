@@ -36,16 +36,16 @@ Bulbasaur (the Green Pokemon) - Pokemon that located from lower vertex to higher
 | Level 11      |        26     |       1468    |
 | Level 12      |       52      |      421      |
 | Level 13      |        275    |      840      |
-| Level 14      |               |               |
-| Level 15      |               |               |
-| Level 16      |               |               |
-| Level 17      |               |               |
-| Level 18      |               |               |
-| Level 19      |               |               |
-| Level 20      |               |               |
-| Level 21      |               |               |
-| Level 22      |               |               |
-| Level 23      |               |               |
+| Level 14      |94               |   413            |
+| Level 15      |   358            | 877              |
+| Level 16      |     110          | 435              |
+| Level 17      |      26         | 1267              |
+| Level 18      |      40         |      342         |
+| Level 19      |        262       |    932           |
+| Level 20      |       145        |   406            |
+| Level 21      |        354       |     948          |
+| Level 22      |          167     | 436              |
+| Level 23      |             356  |  1374             |
 
 
 
